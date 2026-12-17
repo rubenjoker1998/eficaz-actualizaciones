@@ -1,0 +1,9 @@
+{
+ "build": 10,
+ "version": "1.5",
+ "minNative": 10,
+ "zip": "www.zip",
+ "sha256": "b0b41320cfc0a9c1ffb0115690df4959a580974bee6efbff92960ea4dacedcba",
+ "size": 930326,
+ "title": "Actualizaciones automáticas"
+}

@@ -1,0 +1,4 @@
+Actualización EFicaz 1.5
+
+Sube version.json y www.zip a tu repositorio eficaz-actualizaciones de GitHub (Add file > Upload files > Commit changes).
+Sustituyen a los anteriores. index.html y este LEEME solo hace falta subirlos la primera vez.
