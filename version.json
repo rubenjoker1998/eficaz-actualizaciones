@@ -1,9 +1,9 @@
 {
- "build": 11,
- "version": "1.6",
+ "build": 12,
+ "version": "2.0",
  "minNative": 10,
  "zip": "www.zip",
- "sha256": "993065cbd8aca2164191c44f58ee67f6a02d797b86d65f638c8102e5c4580037",
- "size": 940748,
- "title": "SdAs más completas y nueva temporalización"
+ "sha256": "6707545f5352bbc3063ff026bdf45d7d177e2a01c8bec1d6576c397b84df9211",
+ "size": 990198,
+ "title": "Secundaria, Castilla-La Mancha y evaluación renovada"
 }
