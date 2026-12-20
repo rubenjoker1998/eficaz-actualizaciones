@@ -1,9 +1,9 @@
 {
- "build": 13,
- "version": "2.1",
+ "build": 14,
+ "version": "2.2",
  "minNative": 10,
  "zip": "www.zip",
- "sha256": "f5d915f28540cc32850434dadec5b7212d739706473374b532bf7be5d18e2a1e",
- "size": 989786,
- "title": "Banco de juegos renovado"
+ "sha256": "347397ec7ab1fec6c4ef5f2c8ec179f21590dffbf021b3bea57a3c8a98ef9bb6",
+ "size": 997010,
+ "title": "Sincronización con Google Drive"
 }

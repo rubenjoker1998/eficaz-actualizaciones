@@ -1,4 +1,4 @@
-Actualización EFicaz 1.5
+Actualización EFicaz 2.2
 
-Sube version.json y www.zip a tu repositorio eficaz-actualizaciones de GitHub (Add file > Upload files > Commit changes).
-Sustituyen a los anteriores. index.html y este LEEME solo hace falta subirlos la primera vez.
+Sube version.json, www.zip, index.html y la carpeta app (arrástrala entera) a tu repositorio eficaz-actualizaciones de GitHub (Add file > Upload files > Commit changes).
+Sustituyen a los anteriores. La carpeta app es la versión web: se abre en https://rubenjoker1998.github.io/eficaz-actualizaciones/app/
