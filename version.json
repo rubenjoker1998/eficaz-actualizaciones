@@ -1,9 +1,9 @@
 {
- "build": 12,
- "version": "2.0",
+ "build": 13,
+ "version": "2.1",
  "minNative": 10,
  "zip": "www.zip",
- "sha256": "6707545f5352bbc3063ff026bdf45d7d177e2a01c8bec1d6576c397b84df9211",
- "size": 990198,
- "title": "Secundaria, Castilla-La Mancha y evaluación renovada"
+ "sha256": "f5d915f28540cc32850434dadec5b7212d739706473374b532bf7be5d18e2a1e",
+ "size": 989786,
+ "title": "Banco de juegos renovado"
 }
