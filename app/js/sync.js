@@ -221,7 +221,7 @@
   setTimeout(() => { paint(); if (M.on) EF.sync(); }, 2500);
 
   /* ---------- botón de la cabecera ---------- */
-  function paint() {
+  let paint = function () {
     const b = document.getElementById("btn-sync"); if (!b) return;
     b.hidden = !M.on;
     const st = busy ? "busy" : M.err ? "err" : pending() ? "pend" : "ok";
@@ -230,7 +230,29 @@
     b.title = { busy: "Sincronizando…", err: "Sincronización: " + M.err, pend: "Cambios pendientes de sincronizar", ok: "Sincronizado " + (M.last ? new Date(M.last).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }) : "") }[st];
     b.setAttribute("aria-label", b.title);
   }
-  EF.syncPaint = paint;
+  EF.syncPaint = () => paint();
+
+  /* ---------- aviso en la Agenda ---------- */
+  const hoy = () => { const d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); };
+  const hora = t => new Date(t).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" });
+  function stripHtml() {
+    const st = EF.syncState(), k = st.busy ? "busy" : st.err ? "err" : st.pend ? "pend" : "ok";
+    const txt = { busy: "Sincronizando…", err: "No se pudo sincronizar: " + h(st.err), pend: "Cambios pendientes de guardar en Drive", ok: "Sincronizado con Google Drive" + (st.last ? (st.last.slice(0, 10) === new Date().toISOString().slice(0, 10) ? " a las " + hora(st.last) : " el " + EF.fmtCorto(st.last.slice(0, 10))) : "") }[k];
+    return `<i class="sync-dot"></i><span class="grow">${txt}</span>${k === "busy" ? "" : `<b>${k === "err" ? "Reintentar" : "Sincronizar"}</b>`}`;
+  }
+  EF.syncCard = () => {
+    if (oldApk() || !EF.syncAvailable()) return "";
+    if (M.on) return `<button class="sync-strip" id="ag-sync" data-act="syncNow" data-st="${busy ? "busy" : M.err ? "err" : pending() ? "pend" : "ok"}">${stripHtml()}</button>`;
+    if (M.later === hoy()) return "";
+    return `<div class="panel sync-card"><div class="sync-ic">${I("cloud")}</div><div class="grow">
+      <h3>Guarda tu trabajo en Google Drive</h3>
+      <p class="sm">Conecta tu cuenta de Google y tendrás lo mismo en el móvil y en el ordenador: clases, programaciones, SdAs, juegos, evaluaciones… Si pierdes o cambias de móvil, no pierdes nada.</p>
+      <div class="row"><button class="btn pri" data-act="syncOn">${I("cloud")}Conectar con Google</button><button class="btn ghost" data-act="syncLater">Hoy no</button></div>
+      <p class="xs mut">Solo hay que hacerlo una vez. Después se sincroniza sola.</p></div></div>`;
+  };
+  A.syncLater = () => { M.later = hoy(); saveM(); EF.rerender(); EF.toast("Te lo recordaremos mañana. También lo tienes en Ajustes."); };
+  const _paint = paint;
+  paint = function () { _paint(); const s = document.getElementById("ag-sync"); if (s) { s.dataset.st = busy ? "busy" : M.err ? "err" : pending() ? "pend" : "ok"; s.innerHTML = stripHtml(); } };
   A.syncNow = () => EF.sync({ interactive: true });
 
   /* ---------- panel de Ajustes ---------- */

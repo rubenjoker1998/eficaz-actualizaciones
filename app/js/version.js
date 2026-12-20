@@ -3,9 +3,16 @@
 (function () {
   "use strict";
   window.EF = window.EF || {};
-  EF.VERSION = "2.2";
-  EF.BUILD = 14;
+  EF.VERSION = "2.3";
+  EF.BUILD = 15;
   EF.CHANGELOG = [
+    {
+      build: 15, version: "2.3", date: "2026-12-20", title: "Sincronización a mano",
+      items: [
+        ["cloud", "Conecta desde la Agenda", "Si aún no has conectado tu cuenta de Google, lo verás nada más abrir la Agenda. Puedes dejarlo para mañana con «Hoy no»."],
+        ["reset", "Estado siempre a la vista", "Una vez conectada, queda una línea discreta arriba de la Agenda que indica cuándo se sincronizó por última vez. Tócala para sincronizar al momento."]
+      ]
+    },
     {
       build: 14, version: "2.2", date: "2026-12-20", title: "Sincronización con Google Drive",
       items: [

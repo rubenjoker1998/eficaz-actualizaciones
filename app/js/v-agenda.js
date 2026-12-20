@@ -29,7 +29,7 @@
     const fin = addDays(wk, 4);
     const evs = S().events.filter(e => e.date >= wk && e.date <= fin);
     const view = U.wkView || "dia";
-    let out = `<div class="week-nav"><button class="ibtn" data-act="wkMove" data-n="-7" aria-label="Semana anterior">${I("left")}</button>
+    let out = (EF.syncCard ? EF.syncCard() : "") + `<div class="week-nav"><button class="ibtn" data-act="wkMove" data-n="-7" aria-label="Semana anterior">${I("left")}</button>
       <h3>${fmtCorto(wk)} – ${fmtCorto(fin)}</h3>
       <button class="ibtn" data-act="wkMove" data-n="7" aria-label="Semana siguiente">${I("right")}</button></div>
       <div class="row" style="margin-bottom:10px"><div class="seg">${[["dia", "Día"], ["semana", "Semana"]].map(v => `<button data-act="wkView" data-v="${v[0]}" aria-pressed="${view === v[0]}">${v[1]}</button>`).join("")}</div>

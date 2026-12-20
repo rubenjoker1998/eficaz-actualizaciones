@@ -1,9 +1,9 @@
 {
- "build": 14,
- "version": "2.2",
+ "build": 15,
+ "version": "2.3",
  "minNative": 10,
  "zip": "www.zip",
- "sha256": "347397ec7ab1fec6c4ef5f2c8ec179f21590dffbf021b3bea57a3c8a98ef9bb6",
- "size": 997010,
- "title": "Sincronización con Google Drive"
+ "sha256": "be8afef24ee4d3bb310848c3fec649dd2a36ca66388d6832fb13466fa17a1ee2",
+ "size": 997931,
+ "title": "Sincronización a mano"
 }

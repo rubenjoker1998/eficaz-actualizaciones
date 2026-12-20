@@ -1,4 +1,4 @@
-Actualización EFicaz 2.2
+Actualización EFicaz 2.3
 
 Sube version.json, www.zip, index.html y la carpeta app (arrástrala entera) a tu repositorio eficaz-actualizaciones de GitHub (Add file > Upload files > Commit changes).
 Sustituyen a los anteriores. La carpeta app es la versión web: se abre en https://rubenjoker1998.github.io/eficaz-actualizaciones/app/
