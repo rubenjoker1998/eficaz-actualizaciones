@@ -1,9 +1,9 @@
 {
- "build": 15,
- "version": "2.3",
+ "build": 16,
+ "version": "2.4",
  "minNative": 10,
  "zip": "www.zip",
- "sha256": "be8afef24ee4d3bb310848c3fec649dd2a36ca66388d6832fb13466fa17a1ee2",
- "size": 997931,
- "title": "Sincronización a mano"
+ "sha256": "331eb9f511e999203b98d67ac29cce76af53ebd1368628d701303f69e2fa9c82",
+ "size": 1006824,
+ "title": "Material con cantidades y EFicaz en el ordenador"
 }
