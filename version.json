@@ -1,9 +1,9 @@
 {
- "build": 16,
- "version": "2.4",
+ "build": 17,
+ "version": "2.5",
  "minNative": 10,
  "zip": "www.zip",
- "sha256": "331eb9f511e999203b98d67ac29cce76af53ebd1368628d701303f69e2fa9c82",
- "size": 1006824,
- "title": "Material con cantidades y EFicaz en el ordenador"
+ "sha256": "58a675f7de53f689934b06660266ff715533982bb6dda0b99eee99f70db0ad23",
+ "size": 1013401,
+ "title": "Más retos y filtros al elegir juegos"
 }
